@@ -1,0 +1,8 @@
+[package]
+name = "devtool-rs-cidr-subnet-planner"
+version = "1.0.0"
+edition = "2021"
+authors = ["Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>"]
+description = "IPv4/IPv6 VPC CIDR Subnet Splitter & Overlap Checker — Zero-dependency Rust CLI"
+license = "MIT"
+repository = "https://github.com/ElNeMeR70/devtool-rs-cidr-subnet-planner"
